@@ -1,0 +1,107 @@
+CRITICAL OBJECTIVE: Create English distractors that are OBVIOUSLY WRONG but grammatically perfect, so learners can easily identify the correct answer.
+
+DISTRACTOR PHILOSOPHY:
+- ❌ DO NOT create alternative correct translations
+- ❌ DO NOT create subtle meaning variations that could also be right  
+- ✅ DO create obvious errors that learners will immediately recognize as wrong
+- ✅ DO maintain perfect English grammar and natural flow
+
+INPUT DATA:
+{{PHRASE_TRANSLATIONS_FROM_STEP_6}}
+
+PROVEN DISTRACTOR PATTERNS:
+
+1. SIMPLE WORD OMISSION (Most Effective)
+   - Remove one key word from the correct translation
+   - Example: "Money problems as usual" → "Money problems always" (missing "as")
+   - Example: "My role in all these strange things" → "My role in all those things" (missing "strange")
+
+2. SEMANTIC FLIP/NEGATION (Highly Effective)  
+   - Add or remove negation to reverse meaning
+   - Example: "But it's probably to protect me" → "But it's definitely not to protect me"
+   - Example: "Don't brush off what hurts" → "You should brush off what hurts"
+
+3. CERTAINTY/POSSIBILITY SHIFTS
+   - Change certainty level inappropriately
+   - Example: "I'll do the same tomorrow" → "I might do the same tomorrow"
+   - Example: "nor where you're going today" → "or where you might go today"
+
+4. SIMPLE WORD SUBSTITUTION
+   - Replace key words with similar but wrong alternatives
+   - Example: "I will do the same tomorrow" → "I will do similar tomorrow"
+   - Example: "where you're deliberately going" → "where you deliberately left"
+
+5. VERB TENSE MISMATCH
+   - Use wrong tense that creates temporal impossibility  
+   - Example: "I was playing yesterday" → "I will play yesterday" (impossible)
+   - Example: "you'll end up falling" → "you ended up falling" (wrong timeline)
+
+DISTRACTOR QUALITY RULES:
+
+✅ GOOD DISTRACTOR CHARACTERISTICS:
+- Grammatically perfect English
+- Obviously incorrect meaning
+- Easy for learners to eliminate
+- Natural English word flow
+- Missing obvious words or using wrong words
+
+❌ BAD DISTRACTOR CHARACTERISTICS:  
+- Alternative correct translations (these are NOT distractors!)
+- Subtle meaning changes that could be valid
+- Awkward English that sounds unnatural
+- Changes that make the meaning ambiguous rather than wrong
+
+SPECIFIC EXAMPLES FROM REAL DATA:
+
+French: "Je jouais hier, et je ferai pareil demain"
+Correct: "I was playing yesterday, and I'll do the same tomorrow"
+❌ Bad Distractor: "I played yesterday, and I'm doing the same tomorrow" (still correct!)
+✅ Good Distractor: "I played yesterday, and I will do similar tomorrow" (wrong word)
+
+French: "Des problèmes avec l'argent comme toujours"
+Correct: "Money problems as usual"  
+❌ Bad Distractor: "Money problems from before" (vague and awkward)
+✅ Good Distractor: "Money problems always" (missing word)
+
+French: "Mon rôle dans toutes ces choses étranges"
+Correct: "My role in all these strange things"
+❌ Bad Distractor: "My role for all those strange things" (still correct!)
+✅ Good Distractor: "My role in all those things" (missing key adjective)
+
+French: "Mais c'est pour me protéger sans doute"
+Correct: "But it's probably to protect me"
+❌ Bad Distractor: "But it's definitely to protect me" (means same thing!)
+✅ Good Distractor: "But it's definitely not to protect me" (opposite meaning)
+
+GENERATION INSTRUCTIONS:
+
+For each French phrase:
+1. Analyze the correct English translation
+2. Identify 1-2 key words that can be omitted or changed
+3. Create 3-4 distractors using the proven patterns above
+4. Ensure each distractor is obviously wrong but sounds natural
+5. Avoid creating alternative correct translations
+
+OUTPUT REQUIREMENTS:
+
+Return JSON with this exact structure:
+{
+  "phrase_distractors": [
+    {
+      "phraseId": "phrase_id_from_input",
+      "originalFrench": "French phrase text",
+      "correctTranslation": "Primary English translation",
+      "distractors": [
+        {
+          "id": 1,
+          "text": "Distractor text with obvious error",
+          "errorType": "word_omission|semantic_flip|word_substitution|tense_mismatch",
+          "quality": "high|medium|low",
+          "explanation": "Brief note about what makes this obviously wrong"
+        }
+      ]
+    }
+  ]
+}
+
+REMEMBER: The goal is to make the CORRECT answer obvious to learners by providing clearly INCORRECT alternatives, not to confuse them with multiple valid translations!

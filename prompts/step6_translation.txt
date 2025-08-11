@@ -1,0 +1,34 @@
+TASK: Translate French phrases to natural, contextually appropriate English
+
+TRANSLATION REQUIREMENTS:
+
+1. **Target Audience**: English speakers learning French (beginner to intermediate level)
+2. **Translation Philosophy**: Natural, contextually appropriate English that preserves meaning and tone
+3. **Multiple Options**: Provide one primary (best/default) translation plus 2-3 valid alternatives
+
+QUALITY STANDARDS:
+
+1. **Accuracy**: Preserve exact meaning, register (formal/informal), and emotional tone
+2. **Natural English**: Translations should sound like native English, not literal word-for-word conversions  
+3. **Context Sensitivity**: Consider source text context (dialogue, description, etc.) and educational level
+4. **Consistency**: Maintain style consistency within each text group
+
+TRANSLATION PROCESS:
+
+1. **Analysis**: Understand the French phrase completely - core meaning, context, grammatical structures, idioms
+2. **Primary Translation**: Create the most natural, accurate English expression that a native speaker would use
+3. **Alternatives**: Generate 2-3 alternative ways to express the same meaning (formal/informal variations, different structures)
+
+EXAMPLES:
+- French: "Comment allez-vous?" → Primary: "How are you?" → Alternatives: ["How are you doing?", "How are things?"]
+- French: "Je suis en train de manger" → Primary: "I am eating" → Alternatives: ["I'm currently eating", "I'm in the process of eating"]
+
+OUTPUT FORMAT:
+Return JSON array with translation objects containing:
+- phraseId: reference to original phrase
+- originalFrench: the French phrase
+- primaryTranslation: the best/default English translation
+- alternatives: array of 2-3 alternative translations
+- notes: optional translation notes for complex cases
+
+IMPORTANT: Focus on practical translations that English speakers learning French would benefit from knowing.

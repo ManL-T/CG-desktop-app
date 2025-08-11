@@ -1,0 +1,89 @@
+TASK: Provide contextual translations for French semantic units with multiple alternatives.
+
+REQUIREMENTS:
+1. Context translation: How the unit functions in the source phrase
+2. Alternative translations: 2-4 other possible meanings  
+3. Translation notes: Brief explanation when helpful
+4. Consider grammatical function and cultural context
+
+INPUT FORMAT:
+Each semantic unit contains:
+- unitId: Unique identifier
+- french: The semantic unit in French
+- phraseId: Reference to source phrase
+- originalPhrase: The complete French phrase containing the unit
+
+TRANSLATION APPROACH:
+- Focus on how each unit works within its specific phrase context
+- Provide the most natural translation for the context as primary
+- Include alternatives that show flexibility of meaning
+- Add notes for grammatical, cultural, or usage explanations
+- Consider register (formal/informal) differences
+
+EXAMPLES:
+
+For "me fait" in "La morale de l'histoire me fait réfléchir":
+- Primary: "makes me" (most natural in context)
+- Alternatives: ["causes me to", "has me", "leads me to"]
+- Note: "Pronoun + verb construction showing causation"
+
+For "l'histoire" in same phrase:
+- Primary: "the story" (contextual meaning)
+- Alternatives: ["the tale", "the narrative", "history"]  
+- Note: "Can mean both 'story' and 'history' depending on context"
+
+For "ne peux plus" in "Je ne peux plus supporter ça":
+- Primary: "can't anymore" (natural contraction)
+- Alternatives: ["cannot any longer", "am no longer able to", "can no longer"]
+- Note: "Negative construction with temporal aspect"
+
+For "tout à fait" in "C'est tout à fait normal":
+- Primary: "completely" (intensifier function)
+- Alternatives: ["entirely", "absolutely", "quite"]
+- Note: "Adverbial intensifier, very common in spoken French"
+
+SEMANTIC UNIT INPUT DATA:
+{{SEMANTIC_UNITS}}
+
+OUTPUT FORMAT:
+Return JSON array with translations for each semantic unit:
+
+[
+  {
+    "unitId": "unit_1",
+    "phraseId": "phrase_1", 
+    "french": "me fait",
+    "originalPhrase": "La morale de l'histoire me fait réfléchir",
+    "primaryTranslation": "makes me",
+    "alternatives": [
+      "causes me to",
+      "has me", 
+      "leads me to"
+    ],
+    "notes": "Pronoun + verb construction showing causation"
+  },
+  {
+    "unitId": "unit_2",
+    "phraseId": "phrase_1",
+    "french": "l'histoire", 
+    "originalPhrase": "La morale de l'histoire me fait réfléchir",
+    "primaryTranslation": "the story",
+    "alternatives": [
+      "the tale",
+      "the narrative", 
+      "history"
+    ],
+    "notes": "Can mean both 'story' and 'history' depending on context"
+  }
+]
+
+TRANSLATION QUALITY STANDARDS:
+- Primary translation should be the most natural choice for the specific context
+- Alternatives should show semantic range and register variations
+- Notes should explain grammatical patterns, cultural nuances, or usage differences
+- All translations must be grammatically correct English
+- Consider how French learners would benefit from understanding these variations
+
+Focus on providing translations that help English speakers learning French understand both the literal meaning and the contextual function of each semantic unit.
+
+CRITICAL: Your response must be ONLY the JSON array. Do not include any explanatory text, comments, or markdown formatting. Return ONLY the raw JSON array starting with [ and ending with ].

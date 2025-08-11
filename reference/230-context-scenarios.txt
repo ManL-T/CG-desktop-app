@@ -1,0 +1,1385 @@
+1. Conversational Exchanges (Best fit)
+
+- Natural dialogue between 2 people
+- Each turn is typically 4-10 words
+- Topics can shift naturally within conversation
+- Examples: shopping, asking directions, making plans, small talk
+
+2. Simple Instructions/Directions
+
+- Step-by-step guidance
+- Each step naturally falls within word count
+- Can cover diverse activities: recipes, DIY, routes
+- Clear, practical language
+
+3. Observational Comments/Thoughts
+
+- First-person observations about surroundings
+- Stream of consciousness style
+- Topics can jump naturally
+- Like internal monologue or diary entries
+
+4. News Headlines/Brief Announcements
+
+- Naturally concise format
+- Wide variety of topics
+- Self-contained phrases
+- Informative but brief
+
+5. Social Media Posts/Status Updates
+
+- Brief, casual observations
+- Mixed topics common
+- Natural 4-10 word length
+- Contemporary, relatable content
+
+6. Product Reviews/Ratings
+
+- "This coffee maker works perfectly every morning"
+- "The battery life could be much better"
+- Mixed topics across different products
+
+7. Weather Reports/Forecasts
+
+- "Sunny skies expected throughout the entire weekend"
+- "Heavy rain will continue until tomorrow afternoon"
+- Natural variety in conditions and timing
+
+8. Menu Descriptions
+
+- "Grilled salmon served with seasonal roasted vegetables"
+- "Our special sauce contains seven secret ingredients"
+- Diverse ingredients and cooking methods
+
+9. Real Estate Listings
+
+- "Spacious apartment with stunning city views available"
+- "Three bedrooms near excellent public transportation options"
+- Various features and locations
+
+10. Horoscopes/Fortune Telling
+
+- "Your creativity will shine brightly this week"
+- "Unexpected opportunities arrive from an old friend"
+- Naturally vague, covering all life aspects
+
+11. Exercise/Workout Instructions
+
+- "Hold this position for thirty seconds minimum"
+- "Repeat each movement fifteen times per set"
+- Different body parts and activities
+
+12. Travel Tips/Advice
+
+- "Always keep copies of important travel documents"
+- "Book flights early for better price options"
+- Various destinations and situations
+
+13. Health/Wellness Tips
+
+- "Drink eight glasses of water every day"
+- "Take deep breaths when feeling stressed out"
+- Wide range of health topics
+
+14. Fashion/Style Advice
+
+- "These colors work beautifully together this season"
+- "Accessorize simple outfits with bold statement pieces"
+- Different styles and occasions
+
+15. Pet Care Instructions
+
+- "Feed your cat twice daily at regular times"
+- "Dogs need exercise every single day outside"
+- Various animals and care aspects
+Here are even more text types that naturally fit 4-10 word phrases:
+
+16. Safety Warnings/Cautions
+
+- "Keep this product away from small children"
+- "Do not mix these chemicals together ever"
+- Various hazards and precautions
+
+17. Museum/Gallery Descriptions
+
+- "This painting dates from the Renaissance period"
+- "The artist used unusual materials for sculpture"
+- Different artworks and historical periods
+
+18. Sports Commentary Snippets
+
+- "The defender makes an incredible last-minute save"
+- "She breaks the world record by seconds"
+- Various sports and game moments
+
+19. Garden/Plant Care Tips
+
+- "Water these plants early in the morning"
+- "Prune roses after the first spring bloom"
+- Different plants and seasons
+
+20. Tech Support Responses
+
+- "Try restarting your device to fix issues"
+- "Clear the cache to improve loading speed"
+- Various devices and problems
+
+21. Children's Activity Instructions
+
+- "Color inside the lines using bright crayons"
+- "Count how many birds you see outside"
+- Different games and educational activities
+
+22. Wedding/Event Planning Notes
+
+- "The ceremony begins at four o'clock sharp"
+- "Guests should arrive thirty minutes before start"
+- Various event details and logistics
+
+23. Study/Exam Tips
+
+- "Review your notes every evening before bed"
+- "Take regular breaks while studying difficult subjects"
+- Different subjects and techniques
+
+24. Home Maintenance Reminders
+
+- "Check smoke detector batteries twice each year"
+- "Clean gutters before the rainy season starts"
+- Various household tasks and timing
+
+25. Beauty/Skincare Routines
+
+- "Apply sunscreen every day before going outside"
+- "Remove makeup completely before sleeping each night"
+- Different products and techniques
+
+26. Job Interview Advice
+
+- "Prepare three questions to ask the interviewer"
+- "Arrive ten minutes early for your appointment"
+- Various interview scenarios
+
+27. Meditation/Mindfulness Prompts
+
+- "Focus on your breathing for five minutes"
+- "Notice five things you can see around"
+- Different awareness exercises
+
+28. Parking/Traffic Signs
+
+- "No parking between these hours on weekdays"
+- "Speed limit reduced in school zone ahead"
+- Various rules and locations
+
+29. Emergency Procedures
+
+- "Call this number immediately in case of fire"
+- "Meet at the designated assembly point outside"
+- Different emergency scenarios
+
+30. Motivational Quotes/Affirmations
+
+- "Every small step counts toward your goal"
+- "You have the power to change today"
+- Various life aspects
+
+31. Email Auto-Responses
+
+- "I will return to office next Monday"
+- "Currently traveling with limited email access available"
+- Different absence reasons
+
+32. Voicemail Greetings
+
+- "Please leave your message after the beep"
+- "I'll return your call as soon as possible"
+- Various professional/personal contexts
+
+33. Error Messages/Alerts
+
+- "Your password must contain at least eight characters"
+- "This file type is not currently supported"
+- Different systems and issues
+
+34. Shipping/Delivery Updates
+
+- "Your package will arrive by tomorrow afternoon"
+- "Delivery attempted but no one was home"
+- Various delivery scenarios
+
+35. Banking/Financial Notices
+
+- "Your account balance is currently below minimum"
+- "Transaction completed successfully at this ATM location"
+- Different financial situations
+
+36. Recipe Modifications/Substitutions
+
+- "Replace butter with olive oil for healthier option"
+- "Add extra garlic if you prefer stronger flavor"
+- Various ingredients and dietary needs
+
+37. Elevator/Building Announcements
+
+- "Third floor offices closed for maintenance today"
+- "Please use stairs during fire alarm testing"
+- Different building situations
+
+38. Public Transport Announcements
+
+- "Next stop is Central Station platform three"
+- "Please move away from the closing doors"
+- Various transit situations
+
+39. Library Rules/Guidelines
+
+- "Return books within three weeks of borrowing"
+- "Silent study areas located on second floor"
+- Different library policies
+
+40. Gym/Fitness Class Announcements
+
+- "Yoga class moved to studio B today"
+- "Please wipe equipment after each use thoroughly"
+- Various gym situations
+
+41. Restaurant Reservations/Confirmations
+
+- "Your table for four is confirmed tonight"
+- "Please call to modify your reservation time"
+- Different booking scenarios
+
+42. Movie Theater Announcements
+
+- "Please silence all phones during the movie"
+- "Emergency exits located on both side walls"
+- Various cinema rules
+
+43. Hotel Guest Information
+
+- "Breakfast served from seven until ten daily"
+- "Pool closes at nine o'clock every evening"
+- Different amenities and schedules
+
+44. Store Return Policies
+
+- "Returns accepted within thirty days with receipt"
+- "Sale items cannot be returned or exchanged"
+- Various retail policies
+
+45. Allergy Warnings/Food Labels
+
+- "This product contains nuts and dairy ingredients"
+- "Made in facility that processes wheat products"
+- Different allergens and warnings
+
+46. Appointment Reminders
+
+- "Your dental cleaning scheduled for Tuesday morning"
+- "Please arrive fifteen minutes before appointment time"
+- Various appointment types
+
+47. Contest/Competition Rules
+
+- "Winners will be announced next Friday afternoon"
+- "One entry per person allowed each day"
+- Different contest parameters
+
+48. Subscription/Membership Notices
+
+- "Your membership expires at month end automatically"
+- "Upgrade now for additional premium features access"
+- Various service updates
+
+49. Warranty Information
+
+- "This product covered for two years fully"
+- "Damage from misuse voids warranty protection immediately"
+- Different warranty terms
+
+50. Lost and Found Notices
+
+- "Blue wallet found near main entrance yesterday"
+- "Please check lost property office for items"
+- Various lost items
+
+51. Recycling Instructions
+
+- "Rinse containers before placing in recycling bin"
+- "Paper and cardboard go in blue container"
+- Different materials and procedures
+
+52. Passport/Visa Requirements
+
+- "Valid passport required for all international flights"
+- "Tourist visa allows ninety days maximum stay"
+- Various travel documents
+
+53. Insurance Claim Instructions
+
+- "Submit all receipts within ten business days"
+- "Photos of damage required for claim processing"
+- Different claim types
+
+54. School/University Announcements
+
+- "Classes cancelled due to severe weather conditions"
+- "Registration opens Monday for spring semester courses"
+- Various academic notices
+
+55. Neighborhood Watch Alerts
+
+- "Suspicious activity reported on Maple Street yesterday"
+- "Please lock cars and remove valuable items"
+- Different security concerns
+
+56. Festival/Fair Announcements
+
+- "Food trucks arrive at noon on Saturday"
+- "Free parking available behind community center building"
+- Various event details
+
+57. Cleaning Service Instructions
+
+- "Leave keys under doormat for house cleaning"
+- "Please specify rooms requiring special attention today"
+- Different service requests
+
+58. Utility Service Notices
+
+- "Water service interrupted tomorrow for maintenance work"
+- "Electricity rates increase starting next billing cycle"
+- Various utility updates
+
+59. Auction/Bidding Instructions
+
+- "Bidding starts at one hundred dollars minimum"
+- "Payment due immediately after winning final bid"
+- Different auction rules
+
+60. Volunteer Coordination Messages
+
+- "Volunteers needed Saturday morning for beach cleanup"
+- "Please bring work gloves and water bottle"
+- Various volunteer activities
+
+61. Construction/Roadwork Notices
+
+- "This road closed for repairs until Friday"
+- "Expect delays during rush hour all week"
+- Various construction updates
+
+62. Veterinary Care Instructions
+
+- "Give medication twice daily with food only"
+- "Keep bandage dry for next seven days"
+- Different pet treatments
+
+63. Laundry Care Labels
+
+- "Machine wash cold with similar colors only"
+- "Do not bleach or tumble dry high"
+- Various fabric care instructions
+
+64. Playground/Park Rules
+
+- "Children under twelve require adult supervision always"
+- "Park closes thirty minutes after sunset daily"
+- Different recreational rules
+
+65. Conference/Meeting Agendas
+
+- "Budget discussion scheduled for ten thirty sharp"
+- "Lunch break from twelve to one thirty"
+- Various meeting items
+
+66. Airplane Safety Instructions
+
+- "Fasten seatbelts whenever the sign illuminates"
+- "Life vests located under your seat cushion"
+- Different safety procedures
+
+67. Museum Audio Guide Snippets
+
+- "Notice the artist's use of bright colors"
+- "This technique was revolutionary for its time"
+- Various artwork descriptions
+
+68. Cooking Show Instructions
+
+- "Stir constantly to prevent sauce from burning"
+- "Let dough rest for twenty minutes minimum"
+- Different cooking techniques
+
+69. Dance Class Directions
+
+- "Step forward with your right foot first"
+- "Keep your arms extended throughout this movement"
+- Various dance moves
+
+70. Photography Tips
+
+- "Use natural light for best portrait results"
+- "Focus on eyes when photographing people closely"
+- Different photo techniques
+
+71. Car Maintenance Reminders
+
+- "Check tire pressure once every month regularly"
+- "Oil change needed every five thousand miles"
+- Various maintenance tasks
+
+72. Beach/Pool Safety Rules
+
+- "No diving in shallow end of pool"
+- "Swim only when lifeguard is on duty"
+- Different water safety rules
+
+73. Camping/Hiking Guidelines
+
+- "Pack out everything you bring into forest"
+- "Store food in bear-proof containers overnight always"
+- Various outdoor rules
+
+74. Wine Tasting Notes
+
+- "This vintage offers hints of black cherry"
+- "Best paired with aged cheese or chocolate"
+- Different wine descriptions
+
+75. Game Instructions (Board/Card)
+
+- "Each player draws five cards to start"
+- "Roll dice to determine who goes first"
+- Various game rules
+
+76. ATM Transaction Messages
+
+- "Please remove your card and cash now"
+- "Transaction cannot be completed at this time"
+- Different banking messages
+
+77. Dating App Prompts
+
+- "Describe your perfect Sunday afternoon in detail"
+- "Name three things you cannot live without"
+- Various profile questions
+
+78. Podcast Episode Descriptions
+
+- "Today we discuss remote work productivity tips"
+- "Special guest shares her entrepreneurship journey today"
+- Different episode topics
+
+79. Meditation App Instructions
+
+- "Breathe in slowly counting to four seconds"
+- "Let thoughts pass without judging them harshly"
+- Various mindfulness exercises
+
+80. Online Course Announcements
+
+- "New module releases every Monday morning automatically"
+- "Complete quiz before accessing next lesson content"
+- Different course updates
+
+81. Farmer's Market Signs
+
+- "Organic tomatoes grown locally without any pesticides"
+- "Cash only accepted at this vendor stall"
+- Various market information
+
+82. Spa Treatment Descriptions
+
+- "Hot stone massage relieves deep muscle tension"
+- "Facial includes gentle exfoliation and hydrating mask"
+- Different treatment details
+
+83. Theater Performance Notices
+
+- "Latecomers seated only during suitable scene breaks"
+- "Photography prohibited during entire performance tonight"
+- Various theater rules
+
+84. Cruise Ship Announcements
+
+- "Dinner served in main dining room nightly"
+- "Shore excursions depart from deck four promptly"
+- Different cruise information
+
+85. Charity Event Instructions
+
+- "Silent auction closes at nine tonight exactly"
+- "Donate items at registration table near entrance"
+- Various fundraising details
+
+86. Language Exchange Guidelines
+
+- "Speak each language for thirty minutes equally"
+- "Correct pronunciation gently without interrupting conversation flow"
+- Different exchange rules
+
+87. Escape Room Clues
+
+- "The key hides behind the red book"
+- "Combine three numbers to unlock this safe"
+- Various puzzle hints
+
+88. Coffee Shop Orders
+
+- "Large cappuccino with extra foam and cinnamon"
+- "Iced latte with oat milk no sugar"
+- Different drink customizations
+
+89. Webinar Instructions
+
+- "Mute microphone when not speaking to group"
+- "Questions answered during last fifteen minutes only"
+- Various online meeting rules
+
+90. Art Class Directions
+
+- "Mix blue and yellow for perfect green"
+- "Apply paint in thin layers for transparency"
+- Different artistic techniques
+
+91. Toll Road/Bridge Notices
+
+- "Exact change required in right lane only"
+- "Electronic pass holders use express lanes exclusively"
+- Various toll information
+
+92. Furniture Assembly Steps
+
+- "Insert tab A into slot B firmly"
+- "Tighten all screws before flipping unit over"
+- Different assembly instructions
+
+93. Blood Donation Guidelines
+
+- "Eat iron-rich meal before donating blood today"
+- "Wait eight weeks between whole blood donations"
+- Various donation rules
+
+94. Karaoke Bar Rules
+
+- "Sign up sheet located at the bar"
+- "Each singer limited to two songs tonight"
+- Different venue policies
+
+95. Yard Sale/Garage Sale Signs
+
+- "All books priced at one dollar each"
+- "Everything must go by Sunday evening absolutely"
+- Various sale information
+
+96. Snow Day Announcements
+
+- "Schools closed due to dangerous road conditions"
+- "Essential personnel should report as scheduled today"
+- Different weather closures
+
+97. Tattoo Aftercare Instructions
+
+- "Keep tattoo covered for first three hours"
+- "Apply thin layer of ointment twice daily"
+- Various healing guidelines
+
+98. Food Truck Menus
+
+- "Today's special includes fries and drink combo"
+- "Vegan options available upon request any time"
+- Different menu items
+
+99. Bowling Alley Rules
+
+- "Rental shoes required on all lane areas"
+- "Maximum six players allowed per lane booking"
+- Various bowling policies
+
+100. Car Wash Instructions
+
+- "Remove antenna before entering automatic wash bay"
+- "Stay in vehicle with windows closed completely"
+- Different wash procedures
+
+101. Graduation Ceremony Details
+
+- "Graduates line up alphabetically by last name"
+- "Guest seating opens one hour before ceremony"
+- Various ceremony logistics
+
+102. Taxi/Rideshare Messages
+
+- "Your driver arrives in three minutes approximately"
+- "Rate your ride experience using five stars"
+- Different service updates
+
+103. Wildlife Viewing Guidelines
+
+- "Maintain fifty feet distance from all animals"
+- "Flash photography disturbs wildlife behavior patterns significantly"
+- Various nature rules
+
+104. Baking Competition Rules
+
+- "Contestants have two hours to complete challenge"
+- "Judges taste all entries without knowing bakers"
+- Different contest parameters
+
+105. Apartment Building Notices
+
+- "Water shut off Tuesday for pipe repairs"
+- "New parking permits required starting next month"
+- Various building updates
+
+106. Hiking Trail Markers
+
+- "Steep climb ahead for next half mile"
+- "Water source available two miles north approximately"
+- Different trail information
+
+107. Book Club Guidelines
+
+- "Finish reading by our monthly meeting date"
+- "Everyone shares thoughts without spoiling endings please"
+- Various club rules
+
+108. Barber Shop Instructions
+
+- "Wait time approximately twenty minutes from now"
+- "Cash tips appreciated for your barber today"
+- Different shop policies
+
+109. Picnic Area Rules
+
+- "Grills available first come first served basis"
+- "Clean tables after use for next guests"
+- Various park guidelines
+
+110. Craft Fair Vendor Info
+
+- "Setup begins two hours before opening time"
+- "Ten percent commission on all sales today"
+- Different vendor rules
+
+111. Doctor's Office Instructions
+
+- "New patients arrive thirty minutes early please"
+- "Insurance cards needed at every visit now"
+- Various medical policies
+
+112. Concert Venue Rules
+
+- "No professional cameras allowed inside venue tonight"
+- "Merchandise booth located near main entrance area"
+- Different venue policies
+
+113. Babysitting Instructions
+
+- "Bedtime routine starts at eight thirty sharp"
+- "Emergency numbers posted on the refrigerator door"
+- Various childcare notes
+
+114. Vending Machine Messages
+
+- "Insert bills face up for proper recognition"
+- "Machine does not give change over five"
+- Different machine instructions
+
+115. Golf Course Etiquette
+
+- "Repair ball marks on greens after putting"
+- "Let faster groups play through when possible"
+- Various golf rules
+
+116. Boat Rental Instructions
+
+- "Life jackets required for all passengers always"
+- "Return boat by sunset with full tank"
+- Different rental terms
+
+117. Halloween Trick-or-Treat Signs
+
+- "Please take only one piece per child"
+- "No costume means no candy given tonight"
+- Various Halloween rules
+
+118. Garage Door Messages
+
+- "Door automatically closes after ninety seconds elapsed"
+- "Keep area clear while door is moving"
+- Different safety notices
+
+119. Plant Nursery Labels
+
+- "This plant needs full sun exposure daily"
+- "Water deeply once per week during summer"
+- Various plant care info
+
+120. Ice Cream Shop Policies
+
+- "Sample up to three flavors before ordering"
+- "Sugar-free options available in vanilla only today"
+- Different shop rules
+
+121. Self-Checkout Instructions
+
+- "Scan each item before placing in bag"
+- "Wait for scale to register item weight"
+- Various checkout steps
+
+122. Campfire Safety Rules
+
+- "Completely extinguish fire before leaving campsite area"
+- "Keep water bucket nearby at all times"
+- Different fire safety guidelines
+
+123. Subway Platform Announcements
+
+- "Stand clear of platform edge when trains approach"
+- "Report suspicious packages to station personnel immediately"
+- Various transit safety messages
+
+124. Dry Cleaning Tickets
+
+- "Ready for pickup after three business days"
+- "Present this ticket to claim your items"
+- Different service timelines
+
+125. Swimming Lesson Instructions
+
+- "Parents must remain in viewing area only"
+- "Goggles recommended but not required for class"
+- Various class policies
+
+126. Food Delivery Instructions
+
+- "Leave order at door without knocking please"
+- "Driver will text upon arrival at address"
+- Different delivery preferences
+
+127. Recycling Center Signs
+
+- "Flatten all cardboard boxes before recycling them"
+- "No plastic bags accepted in bins here"
+- Various sorting rules
+
+128. Speed Dating Rules
+
+- "Each conversation lasts exactly five minutes only"
+- "Exchange contact info after event ends completely"
+- Different event formats
+
+129. Petting Zoo Guidelines
+
+- "Wash hands before and after touching animals"
+- "Feed animals only approved food sold here"
+- Various interaction rules
+
+130. Escape Room Instructions
+
+- "Work together to solve puzzles within hour"
+- "Ask for hints if stuck too long"
+- Different game guidelines
+
+131. Community Garden Rules
+
+- "Water only your assigned plot area daily"
+- "Share tools but clean after each use"
+- Various garden policies
+
+132. Nail Salon Services
+
+- "Gel polish lasts up to three weeks"
+- "Cuticle treatment included with every manicure service"
+- Different service descriptions
+
+133. Bus Tour Commentary
+
+- "Famous battle took place here in 1863"
+- "Building on left designed by renowned architect"
+- Various tour information
+
+134. Daycare Drop-off Instructions
+
+- "Sign child in at front desk always"
+- "Label all belongings with child's full name"
+- Different daycare policies
+
+135. Ski Resort Announcements
+
+- "Beginner slopes close at four thirty daily"
+- "Visibility poor on upper mountain runs today"
+- Various mountain conditions
+
+136. Thrift Store Policies
+
+- "All sales final with no returns accepted"
+- "Senior discount available every Tuesday morning only"
+- Different store rules
+
+137. Car Rental Instructions
+
+- "Return vehicle with same fuel level please"
+- "Report any damage before leaving rental lot"
+- Various rental procedures
+
+138. Farmers Market Rules
+
+- "Vendors accept cash and some take cards"
+- "Bring reusable bags to reduce waste please"
+- Different market guidelines
+
+139. Zoo Feeding Times
+
+- "Penguin feeding happens daily at three o'clock"
+- "Watch lions eat from viewing platform safely"
+- Various animal schedules
+
+140. Hair Salon Policies
+
+- "Consultations free with no obligation to book"
+- "Cancellations require twenty-four hours advance notice minimum"
+- Different salon rules
+
+141. Paint Store Advice
+
+- "One gallon covers approximately four hundred square feet"
+- "Primer recommended for all dark color changes"
+- Various painting tips
+
+142. Bike Shop Services
+
+- "Basic tune-up includes brake and gear adjustments"
+- "Flat tire repair while you wait available"
+- Different repair options
+
+143. Post Office Services
+
+- "Express mail arrives within two business days"
+- "Package insurance available for valuable items only"
+- Various mailing options
+
+144. Casino Floor Rules
+
+- "Players must be twenty-one or older always"
+- "No photography allowed on gaming floor area"
+- Different casino policies
+
+145. Juice Bar Menu Items
+
+- "Add protein powder for two dollars extra"
+- "All smoothies made with organic fruits daily"
+- Various drink options
+
+146. Parking Meter Instructions
+
+- "Maximum parking time two hours this zone"
+- "Credit cards accepted at all meters now"
+- Different parking rules
+
+147. Lighthouse Tour Information
+
+- "Climb consists of one hundred thirty steps"
+- "Tours cancelled during high wind conditions only"
+- Various tour details
+
+148. Antique Shop Tags
+
+- "Item dates from early nineteenth century approximately"
+- "Price negotiable for serious buyers only today"
+- Different item descriptions
+
+149. Driving School Instructions
+
+- "Student drivers must log fifty practice hours"
+- "Parallel parking required for license test passage"
+- Various driving requirements
+
+150. Cookie Decorating Class Steps
+
+- "Let base coat dry completely before detailing"
+- "Use steady pressure when piping border lines"
+- Different decorating techniques
+
+151. Shoe Store Policies
+
+- "Try both shoes before making final decision"
+- "Comfort fit guarantee valid for thirty days"
+- Various store policies
+
+152. Birthday Party Instructions
+
+- "Cake cutting ceremony begins at two o'clock"
+- "Party favors distributed before guests leave today"
+- Different party schedules
+
+153. Acupuncture Session Guidelines
+
+- "Remain still while needles are in place"
+- "Expect mild sensation at insertion points only"
+- Various treatment instructions
+
+154. Ferry Terminal Announcements
+
+- "Vehicles must arrive thirty minutes before departure"
+- "Foot passengers board after all cars loaded"
+- Different boarding procedures
+
+155. Cooking Class Rules
+
+- "Taste everything you make during class time"
+- "Take home whatever food you prepare today"
+- Various class policies
+
+156. Watch Repair Notices
+
+- "Battery replacement takes approximately ten minutes only"
+- "Vintage watches require special parts ordering sometimes"
+- Different repair timelines
+
+157. Comedy Show Etiquette
+
+- "Heckling comedians will result in removal immediately"
+- "Two drink minimum purchase required per person"
+- Various venue rules
+
+158. Dentist Appointment Reminders
+
+- "Avoid eating two hours before cleaning appointment"
+- "Bring updated insurance information to next visit"
+- Different dental instructions
+
+159. Martial Arts Class Commands
+
+- "Bow before entering or leaving training mat"
+- "Partners must show respect during sparring practice"
+- Various dojo rules
+
+160. Flea Market Guidelines
+
+- "Early bird entrance requires additional fee payment"
+- "Haggling expected on most items sold here"
+- Different market customs
+
+161. Pizza Delivery Promises
+
+- "Thirty minutes or your order is free"
+- "Extra toppings cost two dollars each additional"
+- Various delivery policies
+
+162. Ballet Class Positions
+
+- "Point toes completely when extending leg forward"
+- "Maintain straight posture throughout all movements today"
+- Different dance instructions
+
+163. Hardware Store Advice
+
+- "Measure twice before cutting any materials once"
+- "Return unused items within ninety days only"
+- Various DIY tips
+
+164. Choir Practice Instructions
+
+- "Warm up voices before attempting high notes"
+- "Sheet music provided at each rehearsal session"
+- Different singing guidelines
+
+165. Aquarium Visiting Rules
+
+- "Flash photography stresses marine animals significantly here"
+- "Touch tank creatures gently with two fingers"
+- Various visitor guidelines
+
+166. Consignment Shop Terms
+
+- "Items priced by owner not store staff"
+- "Unsold items donated after sixty days automatically"
+- Different consignment rules
+
+167. Surf Lesson Safety
+
+- "Stay attached to board with ankle leash"
+- "Never turn back on incoming wave sets"
+- Various ocean safety rules
+
+168. Optical Shop Services
+
+- "Eye exam required for contact lens prescription"
+- "Designer frames carry one year warranty included"
+- Different eyewear policies
+
+169. Greenhouse Shopping Tips
+
+- "Choose plants with healthy green leaves only"
+- "Ask staff about specific sunlight requirements first"
+- Various plant selection advice
+
+170. Batting Cage Instructions
+
+- "Helmets required for all batting cage users"
+- "Insert tokens to activate pitching machine immediately"
+- Different facility rules
+
+171. Sewing Class Basics
+
+- "Thread needle before placing fabric under foot"
+- "Backstitch at beginning and end always necessary"
+- Various sewing techniques
+
+172. Jewelry Store Policies
+
+- "Ring sizing included with all purchases here"
+- "Layaway available with twenty percent down payment"
+- Different purchase options
+
+173. Indoor Rock Climbing Rules
+
+- "Harness check required before each climb attempt"
+- "Climbers must have certified belay partner present"
+- Various safety requirements
+
+174. Brunch Restaurant Specials
+
+- "Bottomless mimosas available until two pm only"
+- "Substitute fruit for potatoes no extra charge"
+- Different menu options
+
+175. Storage Unit Rules
+
+- "Access available during daylight hours only currently"
+- "Climate controlled units cost slightly more monthly"
+- Various facility policies
+
+176. Dog Park Etiquette
+
+- "Aggressive dogs must leave park area immediately"
+- "Owners responsible for cleaning after pets always"
+- Different park rules
+
+177. Tailor Shop Services
+
+- "Hemming completed within three business days usually"
+- "Rush alterations available for additional fee only"
+- Various alteration timelines
+
+178. Arcade Game Instructions
+
+- "Insert quarters to begin playing game immediately"
+- "High scores displayed on screen permanently saved"
+- Different game information
+
+179. Wine Shop Recommendations
+
+- "This bottle pairs perfectly with red meat"
+- "Store wine horizontally in cool dark place"
+- Various wine advice
+
+180. Pottery Class Guidelines
+
+- "Center clay completely before shaping begins properly"
+- "Finished pieces ready after kiln firing completes"
+- Different pottery steps
+
+181. Massage Therapy Instructions
+
+- "Inform therapist about pressure preferences before starting"
+- "Drink plenty of water after massage session"
+- Various therapy guidelines
+
+182. Crosswalk Safety Messages
+
+- "Wait for walk signal before crossing street"
+- "Look both ways even with green light"
+- Different pedestrian rules
+
+183. Ice Skating Rink Rules
+
+- "Skate counter-clockwise direction during public sessions only"
+- "Figure skaters use center ice area exclusively"
+- Various rink policies
+
+184. Bookstore Event Notices
+
+- "Author signing begins promptly at seven tonight"
+- "Purchase book for signing admission ticket included"
+- Different event details
+
+185. Power Outage Instructions
+
+- "Unplug sensitive electronics during outage immediately please"
+- "Use flashlights rather than candles for safety"
+- Various emergency guidelines
+
+186. Fishing License Requirements
+
+- "Anglers over sixteen need valid fishing license"
+- "Catch limits posted at each lake entrance"
+- Different fishing regulations
+
+187. Music Festival Rules
+
+- "No outside food or beverages allowed inside"
+- "Re-entry requires hand stamp at gate checkpoint"
+- Various festival policies
+
+188. Carpet Cleaning Tips
+
+- "Blot spills immediately never rub them in"
+- "Professional cleaning recommended every twelve months minimum"
+- Different cleaning advice
+
+189. Tennis Court Etiquette
+
+- "Players limited to one hour during peak"
+- "Proper tennis shoes required on courts always"
+- Various court rules
+
+190. Smoothie Recipe Steps
+
+- "Blend frozen fruit first then add liquid"
+- "Add ice last for desired consistency control"
+- Different blending tips
+
+191. Motorcycle Safety Course
+
+- "Helmets provided but bring your own gloves"
+- "Written test follows practical riding exercises completion"
+- Various course requirements
+
+192. Flower Shop Care Cards
+
+- "Cut stems diagonally before placing in water"
+- "Change water every two days for freshness"
+- Different flower care tips
+
+193. Tutoring Center Policies
+
+- "Sessions must be cancelled twenty-four hours ahead"
+- "First consultation free for all new students"
+- Various center rules
+
+194. Laser Tag Arena Rules
+
+- "No running or physical contact allowed ever"
+- "Game ends when time expires or elimination"
+- Different game policies
+
+195. Currency Exchange Information
+
+- "Current rates posted change throughout business day"
+- "Large transactions may require advance notice please"
+- Various exchange policies
+
+196. Manicure Drying Instructions
+
+- "Avoid touching anything for twenty minutes minimum"
+- "Quick-dry spray speeds process to five minutes"
+- Different drying tips
+
+197. Train Station Luggage Rules
+
+- "Maximum two bags per passenger allowed onboard"
+- "Oversized items require special handling fee payment"
+- Various baggage policies
+
+198. Photo Printing Kiosk Steps
+
+- "Insert memory card or connect phone first"
+- "Select photos then choose print size options"
+- Different printing instructions
+
+199. Retirement Home Visit Hours
+
+- "Visiting hours end at eight pm daily"
+- "Sign guest register at front desk always"
+- Various facility rules
+
+200. Street Fair Vendor Rules
+
+- "Setup begins at six am sharp Saturday"
+- "Vendors provide their own tables and chairs"
+- Different fair requirements
+
+201. Diving Board Safety
+
+- "One person on diving board at once"
+- "Wait until area clears before next dive"
+- Various pool rules
+
+202. Passport Photo Requirements
+
+- "No smiling or glasses in official photos"
+- "White background required for all passport pictures"
+- Different photo rules
+
+203. Trivia Night Rules
+
+- "Teams limited to six players maximum only"
+- "No phones allowed during question rounds please"
+- Various game rules
+
+204. Art Supply Store Tips
+
+- "Student discount requires valid ID card presentation"
+- "Open paint tubes cannot be returned ever"
+- Different store policies
+
+205. Chiropractor Visit Instructions
+
+- "Wear comfortable loose clothing to appointment please"
+- "Initial visit includes full spine assessment today"
+- Various treatment information
+
+206. Mini Golf Course Rules
+
+- "Maximum six players per group allowed only"
+- "Ball must stay on course designated paths"
+- Different game policies
+
+207. Sunrise Yoga Class Notes
+
+- "Bring mat and water bottle every class"
+- "Arrive early to secure preferred spot location"
+- Various class tips
+
+208. Computer Repair Shop Updates
+
+- "Diagnostic fee waived with repair service approval"
+- "Data backup recommended before any repair work"
+- Different service policies
+
+209. Farmers Insurance Claims
+
+- "Document all damage with photos before cleanup"
+- "Claims adjuster contacts within two business days"
+- Various claim procedures
+
+210. Horseback Riding Stable Rules
+
+- "Long pants and closed shoes required always"
+- "Weight limit two hundred pounds per rider"
+- Different riding requirements
+
+211. Candy Store Bulk Pricing
+
+- "Mix and match any flavors same price"
+- "Bulk candy priced by pound not piece"
+- Various pricing information
+
+212. Orchestra Rehearsal Schedule
+
+- "String section rehearses Mondays at seven pm"
+- "Full orchestra meets Thursday evenings only please"
+- Different rehearsal times
+
+213. Tanning Salon Guidelines
+
+- "Maximum session twenty minutes for new customers"
+- "Protective eyewear required during all tanning sessions"
+- Various safety rules
+
+214. Donut Shop Fresh Times
+
+- "Fresh glazed donuts every hour until noon"
+- "Custom orders require one day advance notice"
+- Different product schedules
+
+215. Volleyball League Rules
+
+- "Games start promptly please arrive fifteen early"
+- "Substitute players allowed with captain approval only"
+- Various league policies
+
+216. Senior Center Activities
+
+- "Bingo every Tuesday and Thursday at two"
+- "Computer classes require advance registration sign up"
+- Different activity schedules
+
+217. Shoe Repair Services
+
+- "Heel replacement typically takes two days completion"
+- "Leather conditioning included with major repair work"
+- Various repair timelines
+
+218. Food Court Seating
+
+- "Tables for customer use only while dining"
+- "Clean table after eating for next guests"
+- Different seating policies
+
+219. Piercing Studio Aftercare
+
+- "Clean piercing twice daily with saline solution"
+- "Avoid swimming pools for first two weeks"
+- Various healing instructions
+
+220. Moving Truck Rental Terms
+
+- "Fuel level must match pickup level exactly"
+- "Additional mileage charged after included miles exceeded"
+- Different rental policies
+
+221. Cooking Oil Disposal
+
+- "Never pour cooking oil down sink drains"
+- "Cool completely before disposing in sealed container"
+- Various disposal guidelines
+
+222. Playground Equipment Rules
+
+- "Adult supervision required for children under five"
+- "Remove jewelry before using equipment for safety"
+- Different safety requirements
+
+223. Wine Tasting Etiquette
+
+- "Taste from light wines to heavy ones"
+- "Crackers provided to cleanse palate between wines"
+- Various tasting tips
+
+224. Lock Installation Service
+
+- "New locks installed within one hour typically"
+- "Emergency service available twenty-four hours every day"
+- Different service options
+
+225. Soup Kitchen Volunteer Info
+
+- "Volunteers serve meals from five until seven"
+- "Closed-toe shoes required in kitchen area always"
+- Various volunteer rules
+
+226. Glasses Adjustment Service
+
+- "Free adjustments for glasses purchased here only"
+- "Bring glasses for complimentary cleaning anytime today"
+- Different optical services
+
+227. Charity Run Instructions
+
+- "Race numbers picked up morning of event"
+- "Water stations located every mile along route"
+- Various race information
+
+228. Vacuum Repair Estimates
+
+- "Free estimates on all vacuum repair work"
+- "Most repairs completed within three days maximum"
+- Different repair timelines
+
+229. Cookie Exchange Rules
+
+- "Bring three dozen of one cookie type"
+- "Take home variety pack from all participants"
+- Various exchange guidelines
+
+230. Tree Trimming Safety Notice
+
+- "Professional trimming prevents property damage during storms"
+- "Never trim trees near power lines yourself"
+- Different safety warnings

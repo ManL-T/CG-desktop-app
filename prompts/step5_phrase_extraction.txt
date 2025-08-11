@@ -1,0 +1,55 @@
+Extract Learning Phrases from Generated Texts
+
+OBJECTIVE: Divide texts into optimal learning phrases following strict sentence boundary rules.
+
+GOLDEN RULE: NEVER break complete sentences
+- A sentence is everything between sentence-ending punctuation (. ! ? : ;)
+- NEVER break sentences at commas or other internal punctuation
+
+PROCESS:
+
+Step 1: Sentence Separation
+- Identify sentence-ending punctuation: . ! ? : ;
+- Each complete sentence becomes a potential phrase
+- Preserve original text order throughout the process
+
+Step 2: Word Count Analysis
+- Count words in each sentence
+- Target length: 4-10 words per phrase
+
+Step 3: Combining Rules (for sentences under 4 words only)
+- Check if previous sentence + current ≤ 13 words → combine
+- Else check if current + next sentence ≤ 13 words → combine
+- Else keep as short phrase (2-3 words acceptable when necessary)
+
+Step 4: Long Sentence Handling
+- Sentences over 10 words: Keep intact - DO NOT BREAK
+- Even 12-15 word sentences stay whole
+
+QUALITY CHECKS:
+- Maintain exact original text order
+- Ensure no sentence fragments
+- Verify natural phrase boundaries
+- Confirm appropriate learning unit sizes
+
+INPUT TEXT TO PROCESS:
+Title: {{TEXT_TITLE}}
+Difficulty: {{DIFFICULTY}}
+Content:
+{{TEXT_CONTENT}}
+
+INSTRUCTIONS:
+Process the above French text content immediately. Apply the phrase extraction rules to create learning phrases. Return ONLY the JSON array below, no explanations or additional text.
+
+OUTPUT FORMAT - Return ONLY this JSON structure:
+[
+  {
+    "id": "p1", 
+    "originalText": "Complete French phrase text",
+    "wordCount": 4,
+    "textId": "text1",
+    "phraseIndex": 1
+  }
+]
+
+Return ONLY the JSON array, no other text.

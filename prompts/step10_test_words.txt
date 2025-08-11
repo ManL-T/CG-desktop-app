@@ -1,0 +1,58 @@
+TASK: Select French semantic units suitable for vocabulary testing in language learning games.
+
+SELECTION CRITERIA:
+1. **Educational Value**: Units that help learners build French vocabulary
+2. **Appropriate Difficulty**: Match the project difficulty level (beginner/intermediate/advanced)
+3. **Game Suitability**: Units that work well in multiple-choice or translation exercises
+4. **Clear Translations**: Units with distinct English translations that avoid ambiguity
+
+PRIORITIZE:
+- Core vocabulary words (nouns, verbs, adjectives)
+- Common expressions and phrases
+- Units from originally extracted vocabulary (Step 2)
+- Semantic units with clear, unambiguous meanings
+
+AVOID:
+- Very basic articles (le, la, les) unless part of larger unit
+- Extremely simple prepositions alone (de, à) unless contextually important
+- Units with highly ambiguous translations
+- Overly complex compound expressions for beginners
+
+AUTOMATIC SELECTION:
+- All semantic units that match words from Step 2 extraction are automatically included
+- Additional semantic units can be selected based on educational value
+
+INPUT: Semantic units with their translations from Step 8
+OUTPUT: Selected units suitable for testing
+
+RESPONSE FORMAT:
+{
+  "selectedTestWords": [
+    {
+      "unitId": "unit_1",
+      "frenchText": "paranoïaque",
+      "contextTranslation": "paranoid",
+      "alternatives": ["suspicious", "distrustful"],
+      "selectionReason": "Core adjective from original vocabulary extraction",
+      "difficulty": "beginner",
+      "testType": "multiple_choice"
+    },
+    {
+      "unitId": "unit_5",
+      "frenchText": "se méfie",
+      "contextTranslation": "is suspicious of",
+      "alternatives": ["distrusts", "is wary of"],
+      "selectionReason": "Important reflexive verb construction",
+      "difficulty": "beginner", 
+      "testType": "translation"
+    }
+  ],
+  "selectionSummary": {
+    "totalUnitsConsidered": 25,
+    "unitsSelected": 8,
+    "fromOriginalVocabulary": 6,
+    "additionalEducational": 2
+  }
+}
+
+Focus on selecting units that provide maximum learning value for English speakers studying French.

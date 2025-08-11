@@ -1,0 +1,63 @@
+TASK: Identify semantic units in French phrases.
+
+RULES:
+1. Group articles with nouns: "la morale", "des mensonges", "l'histoire"
+2. Group pronouns with verbs: "me fait", "nous avons", "se sent"
+3. Keep prepositions separate: "de", "à", "dans", "avec"
+4. Group compound expressions: "ne peux plus", "tout à fait"
+5. Separate verbs from objects: "parler" + "à Marie"
+
+EXAMPLES:
+- "La morale de l'histoire me fait réfléchir."
+  → ["La morale", "de", "l'histoire", "me fait", "réfléchir"]
+
+- "Je ne peux plus supporter cette situation."
+  → ["Je", "ne peux plus", "supporter", "cette situation"]
+
+- "Il parle souvent à ses amis."
+  → ["Il", "parle", "souvent", "à", "ses amis"]
+
+GUIDELINES:
+- Maintain natural French phrase boundaries
+- Group elements that function as single semantic units
+- Preserve the logical flow of meaning
+- Keep units that would be translated together
+
+INPUT DATA:
+{{PHRASES}}
+
+OUTPUT FORMAT:
+Return JSON with semantic unit breakdown:
+
+{
+  "phrases": [
+    {
+      "phraseId": "phrase_1",
+      "originalFrench": "La morale de l'histoire me fait réfléchir.",
+      "semanticUnits": [
+        {
+          "id": "unit_1",
+          "text": "La morale"
+        },
+        {
+          "id": "unit_2", 
+          "text": "de"
+        },
+        {
+          "id": "unit_3",
+          "text": "l'histoire"
+        },
+        {
+          "id": "unit_4",
+          "text": "me fait"
+        },
+        {
+          "id": "unit_5",
+          "text": "réfléchir"
+        }
+      ]
+    }
+  ]
+}
+
+RETURN ONLY the semantic units as JSON - no additional explanation needed.

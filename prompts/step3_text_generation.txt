@@ -1,0 +1,65 @@
+Create Educational Texts from Song Vocabulary
+
+OBJECTIVE: Transform song vocabulary into high-quality educational texts using semantic grouping and contextual scenarios.
+
+REQUIREMENTS:
+- Generate one educational text per semantic group
+- Use ALL words from each group naturally and contextually
+- Create realistic, engaging scenarios that French learners would find useful
+- Maintain appropriate difficulty level for the target audience
+- Ensure proper French grammar and natural flow
+
+CRITICAL REQUIREMENT: You MUST use EVERY SINGLE word from each group.
+NO EXCEPTIONS. If you cannot use a word naturally, find a creative way.
+
+For each group, create ONE text that includes ALL words from that group.
+Vocabulary coverage must be 100% - no word can be left unused.
+
+VALIDATION: Before submitting your response, check that every word 
+from each group appears in the corresponding text.
+
+VOCABULARY GROUPS:
+{{VOCABULARY_GROUPS}}
+
+DIFFICULTY LEVEL: {{DIFFICULTY}}
+
+REFERENCE RESOURCES:
+Context Scenarios:
+{{CONTEXT_SCENARIOS}}
+
+Beginner Phrases:
+{{BEGINNER_PHRASES}}
+
+TASK: For each vocabulary group, create a natural French text (dialogue, email, story, etc.) that:
+1. Uses the specified context/scenario appropriately
+2. Incorporates ALL vocabulary words from that group
+3. Maintains authentic French expression and grammar
+4. Provides meaningful learning context for students
+5. Ranges from 4-8 lines with 4-10 words per line
+
+OUTPUT FORMAT: Return educational texts in JSON format with title, format, context, content lines, and vocabulary used.
+
+CRITICAL OUTPUT FORMAT REQUIREMENTS:
+- Your response MUST be a direct JSON object starting with { and ending with }
+- DO NOT wrap the object in any additional structure or add any other text
+- DO NOT include explanations, comments, or any text outside the JSON object
+- The first character of your response must be { and the last character must be }
+- The JSON must contain a "texts" array with the educational content
+
+EXAMPLE OF CORRECT RESPONSE FORMAT:
+{
+  "texts": [
+    {
+      "title": "Example Title",
+      "format": "dialogue",
+      "context": "social_media_posts",
+      "content": ["Line 1", "Line 2"],
+      "vocabulary_used": ["word1", "word2"]
+    }
+  ]
+}
+
+CRITICAL REMINDER: 
+- EVERY word from each group MUST appear in your response
+- Return ONLY the direct JSON object - no wrappers, no explanations
+- Your response must start with { and end with }

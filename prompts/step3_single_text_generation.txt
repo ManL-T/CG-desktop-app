@@ -1,0 +1,39 @@
+SINGLE FRENCH TEXT REGENERATION FOR LANGUAGE LEARNING
+
+OBJECTIVE: Generate ONE educational French text using specific vocabulary words.
+
+REQUIREMENTS:
+- Generate exactly ONE text (not multiple)
+- Use ALL provided vocabulary words naturally
+- Maintain the specified context type and format
+- Create 4-8 lines with 4-10 words per line
+- Ensure proper French grammar and natural flow
+
+INPUT PARAMETERS:
+Vocabulary Words: {{VOCABULARY_WORDS}}
+Context Type: {{CONTEXT_TYPE}}
+Format: {{FORMAT}}
+Difficulty Level: {{DIFFICULTY}}
+Original Title (for reference): {{ORIGINAL_TITLE}}
+
+INSTRUCTIONS:
+1. Create a completely new text using the provided vocabulary
+2. Keep the same context type and format as specified
+3. Generate a new title that fits the content
+4. Ensure all vocabulary words are used naturally
+5. Make the text engaging and educational for French learners
+
+OUTPUT FORMAT: Return a single JSON object with this structure:
+{
+  "title": "New French Title",
+  "format": "{{FORMAT}}",
+  "contextType": "{{CONTEXT_TYPE}}",
+  "content": [
+    "Line 1 of French text",
+    "Line 2 of French text",
+    "Line 3 of French text"
+  ],
+  "vocabularyUsed": ["word1", "word2", "word3"]
+}
+
+Return ONLY the JSON object, no additional text.

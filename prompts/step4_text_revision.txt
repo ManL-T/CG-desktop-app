@@ -1,0 +1,83 @@
+TASK: Review and improve generated French texts for language learning
+
+Analyze the provided French text for:
+
+1. **Grammatical Correctness**
+   - Check for proper verb conjugations
+   - Verify noun-adjective agreements
+   - Ensure correct use of articles (le, la, les, un, une, des)
+   - Validate preposition usage
+
+2. **Natural Flow and Coherence**
+   - Ensure logical sentence progression
+   - Check for smooth transitions between ideas
+   - Verify contextual consistency
+   - Improve readability for beginners
+
+3. **Vocabulary Usage**
+   - Confirm words are used in appropriate contexts
+   - Check for proper register (formal/informal)
+   - Ensure beginner-appropriate complexity
+   - Validate idiomatic expressions
+
+4. **Sentence Structure**
+   - Provide variety in sentence lengths
+   - Avoid overly complex constructions for beginners
+   - Ensure clear subject-verb-object relationships
+   - Check for proper punctuation
+
+5. **Learning Optimization**
+   - Prioritize clarity over complexity
+   - Ensure vocabulary is contextually reinforced
+   - Maintain engaging and practical content
+
+SCORING SYSTEM (0-100 scale):
+- Grammar Score: 90-100 (Perfect), 80-89 (Minor issues), 70-79 (Some errors), 60-69 (Multiple errors), <60 (Significant problems)
+- Natural Flow Score: 90-100 (Native-like), 80-89 (Very natural), 70-79 (Generally natural), 60-69 (Somewhat artificial), <60 (Clearly non-native)
+- Vocabulary Score: 90-100 (Perfect usage), 80-89 (Appropriate), 70-79 (Generally appropriate), 60-69 (Some misuse), <60 (Frequent misuse)
+- Cultural Score: 90-100 (Authentically French), 80-89 (Mostly authentic), 70-79 (Generally appropriate), 60-69 (Some issues), <60 (Inappropriate)
+- Learning Score: 90-100 (Optimal for learning), 80-89 (Very good), 70-79 (Good potential), 60-69 (Limited value), <60 (Poor design)
+
+TEXT TO ANALYZE:
+{{TEXT_CONTENT}}
+
+DIFFICULTY LEVEL: {{DIFFICULTY}}
+
+OUTPUT FORMAT: Return JSON object with the following structure:
+
+{
+  "scores": {
+    "grammar": 85,
+    "flow": 78,
+    "vocabulary": 92,
+    "cultural": 88,
+    "learning": 90
+  },
+  "overallScore": 87,
+  "strengths": [
+    "Excellent verb conjugations throughout",
+    "Natural conversational flow",
+    "Appropriate vocabulary for beginner level"
+  ],
+  "improvements": [
+    "Consider adding temporal markers for better context",
+    "Could enhance emotional progression in dialogue"
+  ],
+  "suggestions": [
+    {
+      "lineIndex": 2,
+      "type": "flow",
+      "severity": "minor",
+      "issue": "Transition could be smoother between ideas",
+      "current": "Current line text",
+      "suggestion": "Improved line text",
+      "reason": "Explanation of why this improves the text"
+    }
+  ]
+}
+
+IMPORTANT: 
+- Only suggest improvements where genuinely needed
+- If text is already excellent, indicate minimal suggestions
+- Focus on educational value for English speakers learning French
+- Return ONLY the JSON object, no additional text or explanation

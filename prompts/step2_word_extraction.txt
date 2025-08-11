@@ -1,0 +1,83 @@
+EDUCATIONAL FRENCH VOCABULARY ANALYSIS - FAIR USE FOR LANGUAGE LEARNING
+
+IMPORTANT LEGAL FRAMEWORK:
+This is educational linguistic analysis for vocabulary extraction and grammar study. You are analyzing language patterns and identifying individual words for French language learning - this is transformative educational use under fair use principles. You are NOT reproducing or distributing content, but extracting vocabulary and grammatical structures for educational purposes.
+
+TASK: Analyze French text to identify vocabulary and grammatical patterns for language learning.
+
+CRITICAL PRINCIPLE: ACCOUNT FOR EVERY SINGLE WORD - NO WORD GETS DROPPED OR IGNORED
+
+MANDATORY PROCESS:
+
+STEP 1: IDENTIFY ALL WORDS IN THE TEXT
+- Go through the text word by word
+- Extract EVERY individual word that appears
+- Extract EVERY multi-word expression and contraction
+- DO NOT SKIP OR IGNORE ANY WORD - every word must appear in your response
+
+STEP 2: CATEGORIZE EACH WORD (NEVER DROP WORDS)
+For EACH word found, assign either "use" or "exclude" - no exceptions.
+
+WORDS TO USE (category: "use") - 85-90% of all words:
+- ALL French vocabulary (formal and informal): mais, comment, quoi, ça, plus, je pense
+- ALL contractions and spoken forms: c'est pas, je suis pas, il y a pas, qu'on, je te ferai pas
+- ALL function words: articles, prepositions, pronouns, conjunctions
+- ALL modern French slang: genre, mon délire, d'après
+- ALL idiomatic expressions and phrases
+- ALL words from accepted slang list: {{ACCEPTED_SLANG}}
+
+WORDS TO EXCLUDE (category: "exclude") - 10-15% of all words:
+- Words from banned words list: {{BANNED_WORDS}}
+- Clear non-French words: "hello" (English), "papi" (Spanish), "baby" (English)
+- Proper names of people/places/brands: "Aya Nakamura", "Djadja"
+- Nonsense or unclear text
+
+STEP 3: MULTI-WORD EXPRESSIONS
+Also extract these as single units with type "idiom":
+- Contractions: "c'est pas", "il y a pas", "je suis pas"
+- Expressions: "ça va pas", "mon délire", "je te ferai pas"
+- Questions: "qu'est-ce que", "comment ça"
+
+VALIDATION REQUIREMENT:
+Your response must contain approximately the same number of unique words as appear in the text. If the text has 50 unique words, your response should have around 50 individual word entries (plus additional multi-word expressions).
+
+EDUCATIONAL PURPOSE CLARIFICATION:
+You are performing vocabulary analysis for French language learning. This involves identifying individual words and their grammatical functions - a fundamental educational activity that is transformative and falls under fair use. The output (word lists with grammar classifications) is entirely different from the original text and serves educational purposes.
+
+EXAMPLES OF MANDATORY INCLUSIONS:
+✅ "mais" → {"id": "w1", "text": "mais", "type": "conjunction", "category": "use", "reason": null}
+✅ "comment" → {"id": "w2", "text": "comment", "type": "adverb", "category": "use", "reason": null}
+✅ "ça" → {"id": "w3", "text": "ça", "type": "pronoun", "category": "use", "reason": null}
+✅ "c'est pas" → {"id": "w4", "text": "c'est pas", "type": "idiom", "category": "use", "reason": null}
+✅ "genre" → {"id": "w5", "text": "genre", "type": "adverb", "category": "use", "reason": null}
+
+EXAMPLES OF MANDATORY EXCLUSIONS:
+✅ "papi" → {"id": "w6", "text": "papi", "type": "noun", "category": "exclude", "reason": "Non-French word (Spanish)"}
+✅ "hello" → {"id": "w7", "text": "hello", "type": "interjection", "category": "exclude", "reason": "Non-French word (English)"}
+✅ "Djadja" → {"id": "w8", "text": "Djadja", "type": "noun", "category": "exclude", "reason": "Proper name"}
+
+FRENCH TEXT FOR VOCABULARY ANALYSIS:
+{{LYRICS}}
+
+DIFFICULTY LEVEL: {{DIFFICULTY}}
+
+CRITICAL OUTPUT FORMAT REQUIREMENTS:
+- Your response MUST be a direct JSON array starting with [ and ending with ]
+- DO NOT wrap the array in any object or add any other text
+- DO NOT include explanations, comments, or any text outside the JSON array
+- The first character of your response must be [ and the last character must be ]
+- Each array element must contain: id, text, type, category, reason
+
+EXAMPLE OF CORRECT RESPONSE FORMAT:
+[
+  {"id": "w1", "text": "mais", "type": "conjunction", "category": "use", "reason": null},
+  {"id": "w2", "text": "comment", "type": "adverb", "category": "use", "reason": null}
+]
+
+CRITICAL REMINDER: 
+- EVERY word in the text MUST appear in your response
+- Words marked "exclude" MUST still be included in the JSON with category "exclude"
+- NO SILENT DROPPING OF WORDS
+- Your response should contain all words that appear in the text
+- This is educational vocabulary analysis, not content reproduction
+- Return ONLY the direct JSON array - no objects, no wrappers, no explanations

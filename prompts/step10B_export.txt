@@ -1,0 +1,60 @@
+TASK: Generate final JSON export for LingoTunes game integration
+
+OBJECTIVE: Create a comprehensive, game-ready JSON file containing all processed educational content from the 10-step workflow.
+
+EXPORT VALIDATION REQUIREMENTS:
+1. **Data Completeness**: Verify all required fields are present and valid
+2. **Format Consistency**: Ensure consistent structure throughout the export
+3. **Game Compatibility**: Structure data for optimal LingoTunes integration
+4. **Quality Assurance**: Final validation of all educational content
+
+EXPORT STRUCTURE:
+{
+  "exportMetadata": {
+    "generatedAt": "ISO timestamp",
+    "cgAppVersion": "version number",
+    "exportFormat": "lingotunes_v1.0",
+    "projectInfo": {
+      "projectName": "project identifier",
+      "songTitle": "song title",
+      "artist": "artist name",
+      "year": "release year",
+      "difficulty": "beginner/intermediate/advanced"
+    }
+  },
+  "gameContent": {
+    "metadata": {
+      "songId": "unique game identifier",
+      "targetLanguage": "french",
+      "nativeLanguage": "english",
+      "contentType": "song_lyrics_educational"
+    },
+    "educationalTexts": "processed French texts",
+    "phrases": "extracted learning phrases with translations",
+    "distractors": "incorrect answer options for games",
+    "semanticUnits": "phrase components with translations",
+    "testableWords": "vocabulary for testing exercises",
+    "gameMetrics": {
+      "totalPhrases": "count",
+      "totalVocabulary": "count", 
+      "difficultyScore": "calculated difficulty",
+      "estimatedPlayTime": "minutes"
+    }
+  }
+}
+
+VALIDATION CHECKS:
+- All phrases have translations and distractors
+- All semantic units have contextual translations
+- Test words are properly formatted for game mechanics
+- No missing or null required fields
+- Consistent difficulty levels throughout content
+
+FINAL QUALITY GATES:
+✅ Educational content completeness
+✅ Translation accuracy verification  
+✅ Game format compatibility
+✅ JSON structure validation
+✅ File size optimization
+
+OUTPUT: Complete game-ready JSON file for LingoTunes integration
