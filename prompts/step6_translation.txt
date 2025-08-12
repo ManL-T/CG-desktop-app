@@ -26,7 +26,7 @@ EXAMPLES:
 OUTPUT FORMAT:
 Return JSON array with translation objects containing:
 - phraseId: reference to original phrase
-- originalFrench: the French phrase
+- phraseTarget: the French phrase
 - primaryTranslation: the best/default English translation
 - alternatives: array of 2-3 alternative translations
 - notes: optional translation notes for complex cases

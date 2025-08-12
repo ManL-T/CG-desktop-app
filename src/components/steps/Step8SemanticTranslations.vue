@@ -260,7 +260,7 @@ const loadProjectData = async () => {
                   unitId: unit.id,
                   french: unit.text,
                   phraseId: phrase.phraseId,
-                  originalPhrase: phrase.originalFrench,
+                  originalPhrase: phrase.phraseTarget,
                   textIndex: textIndex,
                   textTitle: textGroup.textTitle
                 }
@@ -275,7 +275,7 @@ const loadProjectData = async () => {
                     primaryTranslation: unit.primaryTranslation,
                     alternatives: Array.isArray(unit.alternatives) ? [...unit.alternatives] : [],
                     notes: unit.notes || '',
-                    originalPhrase: phrase.originalFrench
+                    originalPhrase: phrase.phraseTarget
                   }
                   existingTranslations.push(existingTranslation)
                   

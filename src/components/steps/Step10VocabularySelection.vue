@@ -381,7 +381,7 @@ const flattenSemanticUnits = () => {
               ...unit,
               displayOrder: displayOrder++,
               sourcePhrase: phrase.phraseId,
-              originalPhrase: phrase.originalFrench,
+              originalPhrase: phrase.phraseTarget,
               textIndex: textIndex,
               phraseIndex: phraseIndex,
               unitIndex: unitIndex,
@@ -680,7 +680,7 @@ const cleanProjectData = (selectedUnits) => {
           
           const phraseData = {
             phraseId: phrase.id,
-            originalFrench: phrase.originalText, // From step 5
+            phraseTarget: phrase.originalText, // From step 5
             semanticUnits: [] // Will be populated below, NO translations here
           }
           
@@ -704,7 +704,7 @@ const cleanProjectData = (selectedUnits) => {
                   
                   return {
                     unitId: unit.id,
-                    frenchText: unit.text,
+                    unitTarget: unit.text,
                     translations: translations
                   }
                 })
@@ -766,7 +766,7 @@ const cleanProjectData = (selectedUnits) => {
   })
   
   // Verify data integrity
-  const phrasesWithFrench = cleanedData.phrases.filter(p => p.originalFrench).length
+  const phrasesWithFrench = cleanedData.phrases.filter(p => p.phraseTarget).length
   const solutionsWithPrimary = cleanedData.solutions.filter(s => s.primaryTranslation).length
   console.log('📊 STEP10: Data integrity check:', {
     phrasesWithFrench: `${phrasesWithFrench}/${cleanedData.phrases.length}`,
@@ -779,7 +779,7 @@ const cleanProjectData = (selectedUnits) => {
   }
   
   if (phrasesWithFrench === 0) {
-    console.error('❌ STEP10: WARNING - No phrases have originalFrench!')
+    console.error('❌ STEP10: WARNING - No phrases have phraseTarget!')
   }
   
   if (solutionsWithPrimary === 0) {

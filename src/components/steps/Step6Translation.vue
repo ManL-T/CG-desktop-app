@@ -519,7 +519,7 @@ const generateTranslations = async () => {
       // CRITICAL: Add explicit JSON formatting instructions (missing from prompt file)
       processedPrompt += `\n\nCRITICAL FORMATTING INSTRUCTIONS:
 - Return ONLY a valid JSON array, no additional text or explanations
-- Each object must have: phraseId, originalFrench, primaryTranslation, alternatives, notes
+- Each object must have: phraseId, phraseTarget, primaryTranslation, alternatives, notes
 - alternatives must be an array of 2-3 strings
 - Do not include markdown formatting or code blocks
 - Start directly with [ and end with ]
@@ -528,7 +528,7 @@ EXAMPLE FORMAT:
 [
   {
     "phraseId": "phrase_1",
-    "originalFrench": "Comment allez-vous?",
+    "phraseTarget": "Comment allez-vous?",
     "primaryTranslation": "How are you?",
     "alternatives": ["How are you doing?", "How are things?"],
     "notes": ""

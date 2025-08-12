@@ -103,7 +103,7 @@
             
             <!-- Original Phrase Display -->
             <div class="original-phrase">
-              <strong>Original:</strong> "{{ phrase.originalFrench }}"
+              <strong>Original:</strong> "{{ phrase.phraseTarget }}"
             </div>
 
             <!-- Semantic Units Editor -->
@@ -326,7 +326,7 @@ const generateSemanticUnits = async () => {
       textGroup.phrases.forEach((phrase, phraseIndex) => {
         allPhrases.push({
           phraseId: phrase.id,
-          originalFrench: phrase.originalText,
+          phraseTarget: phrase.originalText,
           textIndex: textIndex,
           phraseIndex: phraseIndex,
           textTitle: textGroup.textTitle || `Text ${textIndex + 1}`
@@ -358,7 +358,7 @@ const generateSemanticUnits = async () => {
       
       const inputPhrases = batch.map(phrase => ({
         phraseId: phrase.phraseId,
-        originalFrench: phrase.originalFrench
+        phraseTarget: phrase.phraseTarget
       }))
       
       const finalPrompt = promptTemplate.replace('{{PHRASES}}', JSON.stringify(inputPhrases, null, 2))
@@ -431,7 +431,7 @@ const organizeSemanticUnitsData = (aiPhrases, originalPhrases) => {
       console.warn('⚠️ STEP7: No AI units for phrase', phrase.phraseId + ', creating single unit')
       formattedUnits = [{
         id: `${phrase.phraseId}_unit_0`,
-        text: phrase.originalFrench
+        text: phrase.phraseTarget
       }]
     } else {
       formattedUnits = semanticUnits.map((unit, unitIndex) => ({
@@ -442,7 +442,7 @@ const organizeSemanticUnitsData = (aiPhrases, originalPhrases) => {
     
     textGroups.get(phrase.textIndex).phrases.push({
       phraseId: phrase.phraseId,
-      originalFrench: phrase.originalFrench,
+      phraseTarget: phrase.phraseTarget,
       semanticUnits: formattedUnits,
       validationError: null
     })

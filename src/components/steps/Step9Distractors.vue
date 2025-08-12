@@ -451,7 +451,7 @@ const generateDistractors = async () => {
             
             flattenedPhrases.push({
               phraseId: phraseId,
-              originalFrench: phrase.originalText,
+              phraseTarget: phrase.originalText,
               correctTranslation: phrase.primaryTranslation,
               groupIndex,
               phraseIndex,
@@ -499,7 +499,7 @@ const generateDistractors = async () => {
         
         return {
           phraseId: phrase.phraseId,
-          originalFrench: phrase.originalFrench,
+          phraseTarget: phrase.phraseTarget,
           correctTranslation: phrase.correctTranslation,
           context: phrase.textTitle,
           semanticUnits: semanticContext
@@ -534,7 +534,7 @@ const generateDistractors = async () => {
       processedPrompt += `\n\nCRITICAL FORMATTING INSTRUCTIONS:
 - Return ONLY a valid JSON object, no additional text or explanations
 - Use the exact structure: {"phrase_distractors": [...]}
-- Each phrase must have: phraseId, originalFrench, correctTranslation, distractors array
+- Each phrase must have: phraseId, phraseTarget, correctTranslation, distractors array
 - Generate EXACTLY 3 distractors per phrase (no more, no less)  
 - Each distractor must have: id, text, errorType, quality, explanation
 - Do not include markdown formatting or code blocks
@@ -692,7 +692,7 @@ const regeneratePhrase = async (phraseId) => {
     // Prepare single phrase data
     const phraseData = [{
       phraseId: targetPhrase.id,  // Fixed: use phrase.id
-      originalFrench: targetPhrase.originalText,
+      phraseTarget: targetPhrase.originalText,
       correctTranslation: targetPhrase.primaryTranslation
     }]
     

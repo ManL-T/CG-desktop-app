@@ -82,25 +82,51 @@ For each French phrase:
 4. Ensure each distractor is obviously wrong but sounds natural
 5. Avoid creating alternative correct translations
 
-OUTPUT REQUIREMENTS:
+OUTPUT AND CRITICAL VALIDATION REQUIREMENTS:
 
-Return JSON with this exact structure:
+1. MANDATORY PHRASE COUNT: You MUST return distractors for ALL phrases provided in the input data. No exceptions.
+
+2. EXACT COUNT VALIDATION: 
+   - Input phrases count: {{EXPECTED_PHRASE_COUNT}}
+   - Your response MUST contain exactly {{EXPECTED_PHRASE_COUNT}} entries in the phrase_distractors array
+   - Every phraseId from the input MUST appear in your response
+
+3. REQUIRED PHRASE IDS: Your response must include ALL of these phraseIds:
+   {{EXPECTED_PHRASE_IDS}}
+
+4. MANDATORY JSON STRUCTURE:
+```json
 {
   "phrase_distractors": [
     {
-      "phraseId": "phrase_id_from_input",
-      "originalFrench": "French phrase text",
-      "correctTranslation": "Primary English translation",
+      "phraseId": "text_X_pY",
+      "phraseTarget": "French phrase text",
+      "correctTranslation": "English translation", 
       "distractors": [
         {
           "id": 1,
-          "text": "Distractor text with obvious error",
-          "errorType": "word_omission|semantic_flip|word_substitution|tense_mismatch",
-          "quality": "high|medium|low",
-          "explanation": "Brief note about what makes this obviously wrong"
+          "text": "Wrong but plausible translation",
+          "errorType": "word_substitution|tense_mismatch|semantic_flip|word_omission",
+          "quality": "high",
+          "explanation": "Brief explanation of the error"
+        },
+        {
+          "id": 2,
+          "text": "Another wrong translation",
+          "errorType": "word_substitution|tense_mismatch|semantic_flip|word_omission", 
+          "quality": "high",
+          "explanation": "Brief explanation"
+        },
+        {
+          "id": 3,
+          "text": "Third wrong translation",
+          "errorType": "word_substitution|tense_mismatch|semantic_flip|word_omission",
+          "quality": "high", 
+          "explanation": "Brief explanation"
         }
       ]
     }
+    // REPEAT FOR ALL {{EXPECTED_PHRASE_COUNT}} PHRASES
   ]
 }
 

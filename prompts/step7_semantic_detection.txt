@@ -33,7 +33,7 @@ Return JSON with semantic unit breakdown:
   "phrases": [
     {
       "phraseId": "phrase_1",
-      "originalFrench": "La morale de l'histoire me fait réfléchir.",
+      "phraseTarget": "La morale de l'histoire me fait réfléchir.",
       "semanticUnits": [
         {
           "id": "unit_1",

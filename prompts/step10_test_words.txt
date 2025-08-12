@@ -30,7 +30,7 @@ RESPONSE FORMAT:
   "selectedTestWords": [
     {
       "unitId": "unit_1",
-      "frenchText": "paranoïaque",
+      "unitTarget": "paranoïaque",
       "contextTranslation": "paranoid",
       "alternatives": ["suspicious", "distrustful"],
       "selectionReason": "Core adjective from original vocabulary extraction",
@@ -39,7 +39,7 @@ RESPONSE FORMAT:
     },
     {
       "unitId": "unit_5",
-      "frenchText": "se méfie",
+      "unitTarget": "se méfie",
       "contextTranslation": "is suspicious of",
       "alternatives": ["distrusts", "is wary of"],
       "selectionReason": "Important reflexive verb construction",
